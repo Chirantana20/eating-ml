@@ -1,0 +1,106 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Definition of the design system. All colors, gradients, fonts, etc should be defined here. 
+All colors MUST be HSL.
+*/
+
+@layer base {
+  :root {
+    --background: 32 40% 97%;
+    --foreground: 200 15% 25%;
+
+    --card: 0 0% 100%;
+    --card-foreground: 200 15% 25%;
+
+    --popover: 0 0% 100%;
+    --popover-foreground: 200 15% 25%;
+
+    --primary: 165 55% 48%;
+    --primary-foreground: 0 0% 100%;
+
+    --secondary: 20 85% 75%;
+    --secondary-foreground: 200 15% 25%;
+
+    --muted: 32 35% 92%;
+    --muted-foreground: 200 10% 45%;
+
+    --accent: 270 45% 75%;
+    --accent-foreground: 200 15% 25%;
+
+    --destructive: 0 70% 60%;
+    --destructive-foreground: 0 0% 100%;
+
+    --border: 32 30% 88%;
+    --input: 32 30% 88%;
+    --ring: 165 55% 48%;
+
+    --radius: 1rem;
+    
+    --gradient-healing: linear-gradient(135deg, hsl(165 55% 48% / 0.15), hsl(270 45% 75% / 0.1));
+    --gradient-warm: linear-gradient(135deg, hsl(20 85% 75% / 0.2), hsl(32 40% 97%));
+    --shadow-soft: 0 4px 20px hsl(165 55% 48% / 0.08);
+    --transition-gentle: all 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+
+    --sidebar-background: 0 0% 98%;
+
+    --sidebar-foreground: 240 5.3% 26.1%;
+
+    --sidebar-primary: 240 5.9% 10%;
+
+    --sidebar-primary-foreground: 0 0% 98%;
+
+    --sidebar-accent: 240 4.8% 95.9%;
+
+    --sidebar-accent-foreground: 240 5.9% 10%;
+
+    --sidebar-border: 220 13% 91%;
+
+    --sidebar-ring: 217.2 91.2% 59.8%;
+  }
+
+  .dark {
+    --background: 200 20% 12%;
+    --foreground: 32 40% 92%;
+
+    --card: 200 18% 15%;
+    --card-foreground: 32 40% 92%;
+
+    --popover: 200 18% 15%;
+    --popover-foreground: 32 40% 92%;
+
+    --primary: 165 55% 55%;
+    --primary-foreground: 0 0% 100%;
+
+    --secondary: 20 75% 65%;
+    --secondary-foreground: 0 0% 100%;
+
+    --muted: 200 15% 20%;
+    --muted-foreground: 32 30% 65%;
+
+    --accent: 270 40% 65%;
+    --accent-foreground: 0 0% 100%;
+
+    --destructive: 0 70% 55%;
+    --destructive-foreground: 0 0% 100%;
+
+    --border: 200 15% 22%;
+    --input: 200 15% 22%;
+    --ring: 165 55% 55%;
+    
+    --gradient-healing: linear-gradient(135deg, hsl(165 55% 55% / 0.15), hsl(270 40% 65% / 0.1));
+    --gradient-warm: linear-gradient(135deg, hsl(20 75% 65% / 0.15), hsl(200 20% 12%));
+    --shadow-soft: 0 4px 20px hsl(165 55% 55% / 0.12);
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-background text-foreground;
+  }
+}

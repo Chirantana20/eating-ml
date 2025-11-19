@@ -1,0 +1,7 @@
+project_id = "mdbrmrsqfdcdbyytuers"
+
+[functions.predict-eating-disorder]
+verify_jwt = false
+
+[functions.predict-ogtt]
+verify_jwt = false
